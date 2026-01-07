@@ -11,7 +11,7 @@ export class UserService {
   ) {
   }
 
-  async getUser() {
-    return await this.userRepo.find();
+  async getUser(id: number) {
+    return await this.userRepo.findOne({ where: { id } });
   }
 }
